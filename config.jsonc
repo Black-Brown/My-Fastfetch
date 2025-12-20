@@ -17,11 +17,5 @@
     "battery",
     "break"
   ],
-
-  "logo": {
-    "type": "kitty-direct",
-    "source": "/home/darkbrown/Pictures/Wallpapers/logo.png",
-    "width": 40,
-    "padding": { "right": 1 }
-  }
+  
 }
